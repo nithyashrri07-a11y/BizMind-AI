@@ -26,12 +26,21 @@ It uses an AI Agent, a locally hosted language model, Retrieval-Augmented Genera
 
 ## Architecture
 
-1. User submits a question through the n8n Chat Trigger.
-2. The question is converted into an embedding.
-3. Qdrant retrieves relevant GST knowledge.
-4. The retrieved context and user question are combined.
-5. The AI Agent uses the Ollama language model to generate a response.
-6. Simple Memory maintains conversation context.
+See [Architecture Documentation](documentation/architecture.md) for the chat workflow, retrieval process, and knowledge ingestion diagram.
+
+## Screenshots
+
+### n8n Workflow
+![BizMind AI Workflow](screenshots/01-workflow.png)
+
+### AI Agent Configuration
+![AI Agent Configuration](screenshots/02-ai-agent.png)
+
+### GST Question and Answer
+![GST Test](screenshots/03-gst-test.png)
+
+### Conversation Memory Test
+![Memory Test](screenshots/04-memory-test.png)
 
 ## Knowledge Base
 
@@ -64,6 +73,14 @@ These results represent a limited set of manual prototype tests, not comprehensi
 - Responses depend on the available knowledge base and language model.
 - The prototype has not been validated for production use.
 
+## Future Improvements
+
+- Expand the verified business knowledge base.
+- Add more business-related knowledge domains.
+- Improve response validation and error handling.
+- Develop a user-friendly web interface.
+- Add more comprehensive retrieval and memory tests.
+
 ## Project Structure
 
 ```text
@@ -73,17 +90,14 @@ BizMind-AI/
 ├── knowledge-base/
 │   └── GST-Fundamentals.txt
 ├── documentation/
+│   └── architecture.md
 ├── screenshots/
+│   ├── 01-workflow.png
+│   ├── 02-ai-agent.png
+│   ├── 03-gst-test.png
+│   └── 04-memory-test.png
 └── README.md
 ```
-
-## Future Improvements
-
-- Expand the verified business knowledge base.
-- Add more business-related knowledge domains.
-- Improve response validation and error handling.
-- Develop a user-friendly web interface.
-- Add more comprehensive retrieval and memory tests.
 
 ## Project Status
 
