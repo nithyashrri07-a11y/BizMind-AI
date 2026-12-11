@@ -1,0 +1,39 @@
+# GST Fundamentals – India
+
+## 1. What is GST?
+GST stands for Goods and Services Tax. It is an indirect, destination-based tax on the supply of goods and services in India.
+
+## 2. Types of GST
+
+**CGST – Central Goods and Services Tax**  
+The central government's component of GST. It generally applies to intra-state supplies along with SGST or UTGST.
+
+**SGST – State Goods and Services Tax**  
+The state government's component of GST. It generally applies to intra-state supplies along with CGST.
+
+**IGST – Integrated Goods and Services Tax**  
+IGST generally applies to inter-state supplies of goods and services.
+
+## 3. Intra-state vs Inter-state Supply
+
+**Intra-state supply:** The location of the supplier and the place of supply are generally in the same state or union territory. CGST and SGST/UTGST generally apply.
+
+**Inter-state supply:** The location of the supplier and the place of supply are in different states or union territories. IGST generally applies.
+
+## 4. Simple Example
+ABC Traders operates in Tamil Nadu.
+
+- A qualifying supply within Tamil Nadu generally attracts CGST and SGST.
+- A qualifying supply from Tamil Nadu to Kerala generally attracts IGST.
+
+## 5. Important Terminology
+
+- **Supplier:** A person or business making a supply of goods or services.
+- **Recipient:** The person or business receiving goods or services.
+- **Place of supply:** The legally determined place used to identify the nature of a supply and applicable tax treatment.
+- **Input Tax Credit (ITC):** Credit of eligible GST paid on business purchases that can be used against output tax liability, subject to applicable conditions.
+
+## 6. Accuracy Note
+GST treatment depends on applicable law and place-of-supply rules. Special cases and exceptions may apply.
+
+Do not guess GST rates, registration thresholds, exemptions, filing deadlines or legal requirements. If information is unavailable, check official GST sources or consult a qualified GST practitioner.
